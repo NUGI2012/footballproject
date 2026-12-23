@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teams | Football Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<header class="header">
+  <a class="logo" href="index.html">⚽ FOOTBALL<span>HUB</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a class="current" href="teams.html">Teams</a>
+    <a href="standings.html">Standings</a>
+    <a href="fixtures.html">Fixtures</a>
+    <a href="story.html">Story</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Change theme">☾</button>
+</header>
+<main>
+<section class="section page-section" id="teams">
+  <div class="section-title">
+    <div><p class="tag">THE BIG NAMES</p><h2>FOOTBALL <span>TEAMS</span></h2></div>
+    <input id="searchInput" type="search" placeholder="Search a team...">
+  </div>
+  <div class="filters">
+    <button class="filter active" data-league="All">All</button>
+    <button class="filter" data-league="Premier League">Premier League</button>
+    <button class="filter" data-league="La Liga">La Liga</button>
+    <button class="filter" data-league="Serie A">Serie A</button>
+  </div>
+  <div class="team-grid" id="teamGrid"></div>
+  <p class="empty" id="emptyMessage" hidden>No teams found.</p>
+</section>
+</main>
+<footer>
+  <a class="logo" href="index.html">⚽ FOOTBALL<span>HUB</span></a>
+  <p>Made for the love of football.</p>
+  <a href="#top">BACK TO TOP ↑</a>
+  <small>© 2026 FOOTBALL HUB · STUDENT PROJECT</small>
+</footer>
+</body>
+</html>
